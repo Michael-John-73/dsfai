@@ -1,0 +1,162 @@
+{
+  "sample_plan_sha256": "7fb9255c276d9542fda5e093d5f2d4653349d4bc1c4ec4f6b4abb60646c11988",
+  "thresholds_sha256": "8e1ba7daa0866babcccb2984eaf113b384c82925aa2e724ee95fc8a5461f9af0",
+  "score_receipt_sha256": "d7f5cfb3f9dcbcff55c2699f24fc307721a49d35a897af103188163d1a186dc1",
+  "eligible_same_statistic": "Clean RGB B2 exact two registered IDs, one preassigned 90:10 direction per pair.",
+  "same_tail_per_endpoint": 0.00625,
+  "same_generator": [
+    {
+      "generator": "PixArt-alpha/PixArt-Sigma-XL-2-512-MS",
+      "prompt_relation": "same",
+      "n": 163,
+      "recovered": 6,
+      "rate": 0.03680981595092025,
+      "lower": 0.009992432522999355,
+      "upper": 0.09129094289138265,
+      "half_width": 0.04064925518419164,
+      "planned_half_width": 0.1,
+      "within_planned_half_width": true,
+      "by_preassigned_first_weight": {
+        "10": {
+          "n": 82,
+          "recovered": 3
+        },
+        "90": {
+          "n": 81,
+          "recovered": 3
+        }
+      }
+    },
+    {
+      "generator": "PixArt-alpha/PixArt-Sigma-XL-2-512-MS",
+      "prompt_relation": "different",
+      "n": 163,
+      "recovered": 69,
+      "rate": 0.4233128834355828,
+      "lower": 0.3268933286061848,
+      "upper": 0.5240806507190663,
+      "half_width": 0.09859366105644074,
+      "planned_half_width": 0.1,
+      "within_planned_half_width": true,
+      "by_preassigned_first_weight": {
+        "10": {
+          "n": 78,
+          "recovered": 39
+        },
+        "90": {
+          "n": 85,
+          "recovered": 30
+        }
+      }
+    },
+    {
+      "generator": "stabilityai/stable-diffusion-2-1-base",
+      "prompt_relation": "same",
+      "n": 163,
+      "recovered": 2,
+      "rate": 0.012269938650306749,
+      "lower": 0.0007148054773792782,
+      "upper": 0.05402192629733817,
+      "half_width": 0.026653560409979446,
+      "planned_half_width": 0.1,
+      "within_planned_half_width": true,
+      "by_preassigned_first_weight": {
+        "10": {
+          "n": 77,
+          "recovered": 0
+        },
+        "90": {
+          "n": 86,
+          "recovered": 2
+        }
+      }
+    },
+    {
+      "generator": "stabilityai/stable-diffusion-2-1-base",
+      "prompt_relation": "different",
+      "n": 163,
+      "recovered": 5,
+      "rate": 0.03067484662576687,
+      "lower": 0.007044751111018153,
+      "upper": 0.08250686605516935,
+      "half_width": 0.0377310574720756,
+      "planned_half_width": 0.1,
+      "within_planned_half_width": true,
+      "by_preassigned_first_weight": {
+        "10": {
+          "n": 87,
+          "recovered": 2
+        },
+        "90": {
+          "n": 76,
+          "recovered": 3
+        }
+      }
+    }
+  ],
+  "one_known_tail": 0.008333333333333333,
+  "one_known_planned_precision_increment": 0.01,
+  "one_known": {
+    "rgb": {
+      "B1": {
+        "n": 2504,
+        "false_pairs": 18,
+        "observed_rate": 0.00718849840255591,
+        "upper": 0.012342396886022861,
+        "upper_minus_observed": 0.005153898483466951,
+        "limit": 0.01,
+        "within_limit": false
+      },
+      "B2": {
+        "n": 2504,
+        "false_pairs": 5,
+        "observed_rate": 0.001996805111821086,
+        "upper": 0.005336850279241211,
+        "upper_minus_observed": 0.0033400451674201245,
+        "limit": 0.01,
+        "within_limit": true
+      }
+    },
+    "jpeg": {
+      "B1": {
+        "n": 2504,
+        "false_pairs": 11,
+        "observed_rate": 0.00439297124600639,
+        "upper": 0.008701086814197557,
+        "upper_minus_observed": 0.004308115568191167,
+        "limit": 0.01,
+        "within_limit": true
+      },
+      "B2": {
+        "n": 2504,
+        "false_pairs": 13,
+        "observed_rate": 0.005191693290734824,
+        "upper": 0.00976286768664114,
+        "upper_minus_observed": 0.0045711743959063154,
+        "limit": 0.01,
+        "within_limit": true
+      }
+    },
+    "crop": {
+      "B1": {
+        "n": 2504,
+        "false_pairs": 26,
+        "observed_rate": 0.010383386581469648,
+        "upper": 0.016322842471208274,
+        "upper_minus_observed": 0.005939455889738626,
+        "limit": 0.01,
+        "within_limit": false
+      },
+      "B2": {
+        "n": 2504,
+        "false_pairs": 8,
+        "observed_rate": 0.003194888178913738,
+        "upper": 0.007061586003130765,
+        "upper_minus_observed": 0.0038666978242170268,
+        "limit": 0.01,
+        "within_limit": true
+      }
+    }
+  },
+  "interpretation": "Fixed two-model setting. Same-generator strata are descriptive. Risk estimates apply to this separate one-registered-source cohort. The two interval families are separately simultaneous."
+}

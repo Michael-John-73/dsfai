@@ -1,0 +1,22 @@
+{
+  "scope": "generated_confirmatory",
+  "gpu": {
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "vram_gib": 15.92,
+    "cuda": "13.2",
+    "torch": "2.14.1+cu132",
+    "sscd_precision": "FP32 (TF32 disabled)",
+    "bf16": true,
+    "compute_capability": [
+      12,
+      0
+    ]
+  },
+  "packages": {
+    "torch": "2.14.1+cu132",
+    "torchvision": "0.29.1+cu132",
+    "scipy": "1.18.1",
+    "numpy": "2.5.4",
+    "Pillow": "13.0.0"
+  }
+}

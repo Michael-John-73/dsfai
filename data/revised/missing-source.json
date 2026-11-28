@@ -1,0 +1,229 @@
+{
+  "n_original_pairs": 384,
+  "n_per_missing_type": 768,
+  "false_pairs": {
+    "rgb": {
+      "B1": {
+        "weak": 3,
+        "strong": 0
+      },
+      "B2": {
+        "weak": 0,
+        "strong": 0
+      }
+    },
+    "jpeg": {
+      "B1": {
+        "weak": 3,
+        "strong": 0
+      },
+      "B2": {
+        "weak": 0,
+        "strong": 0
+      }
+    },
+    "crop": {
+      "B1": {
+        "weak": 4,
+        "strong": 0
+      },
+      "B2": {
+        "weak": 0,
+        "strong": 0
+      }
+    }
+  },
+  "paired_removal": {
+    "rgb": {
+      "B1": {
+        "weak": 3,
+        "strong": 0,
+        "weak_only": 3,
+        "strong_only": 0,
+        "direction": "unresolved",
+        "directions": 768,
+        "per_first_weight": {
+          "10": {
+            "weak_only": 3,
+            "strong_only": 0
+          },
+          "90": {
+            "weak_only": 0,
+            "strong_only": 0
+          }
+        },
+        "weak_minus_strong": {
+          "estimate": 0.00390625,
+          "lower": -0.017471439221581786,
+          "upper": 0.0255832620435434,
+          "n": 384
+        }
+      },
+      "B2": {
+        "weak": 0,
+        "strong": 0,
+        "weak_only": 0,
+        "strong_only": 0,
+        "direction": "unresolved",
+        "directions": 768,
+        "per_first_weight": {
+          "10": {
+            "weak_only": 0,
+            "strong_only": 0
+          },
+          "90": {
+            "weak_only": 0,
+            "strong_only": 0
+          }
+        },
+        "weak_minus_strong": {
+          "estimate": 0.0,
+          "lower": -0.017723693242411683,
+          "upper": 0.017723693242411683,
+          "n": 384
+        }
+      }
+    },
+    "jpeg": {
+      "B1": {
+        "weak": 3,
+        "strong": 0,
+        "weak_only": 3,
+        "strong_only": 0,
+        "direction": "unresolved",
+        "directions": 768,
+        "per_first_weight": {
+          "10": {
+            "weak_only": 2,
+            "strong_only": 0
+          },
+          "90": {
+            "weak_only": 1,
+            "strong_only": 0
+          }
+        },
+        "weak_minus_strong": {
+          "estimate": 0.00390625,
+          "lower": -0.01766190580659558,
+          "upper": 0.026221623239723834,
+          "n": 384
+        }
+      },
+      "B2": {
+        "weak": 0,
+        "strong": 0,
+        "weak_only": 0,
+        "strong_only": 0,
+        "direction": "unresolved",
+        "directions": 768,
+        "per_first_weight": {
+          "10": {
+            "weak_only": 0,
+            "strong_only": 0
+          },
+          "90": {
+            "weak_only": 0,
+            "strong_only": 0
+          }
+        },
+        "weak_minus_strong": {
+          "estimate": 0.0,
+          "lower": -0.017723693242411683,
+          "upper": 0.017723693242411683,
+          "n": 384
+        }
+      }
+    },
+    "crop": {
+      "B1": {
+        "weak": 4,
+        "strong": 0,
+        "weak_only": 4,
+        "strong_only": 0,
+        "direction": "unresolved",
+        "directions": 768,
+        "per_first_weight": {
+          "10": {
+            "weak_only": 0,
+            "strong_only": 0
+          },
+          "90": {
+            "weak_only": 4,
+            "strong_only": 0
+          }
+        },
+        "weak_minus_strong": {
+          "estimate": 0.005208333333333333,
+          "lower": -0.01715752962890493,
+          "upper": 0.027787614499280903,
+          "n": 384
+        }
+      },
+      "B2": {
+        "weak": 0,
+        "strong": 0,
+        "weak_only": 0,
+        "strong_only": 0,
+        "direction": "unresolved",
+        "directions": 768,
+        "per_first_weight": {
+          "10": {
+            "weak_only": 0,
+            "strong_only": 0
+          },
+          "90": {
+            "weak_only": 0,
+            "strong_only": 0
+          }
+        },
+        "weak_minus_strong": {
+          "estimate": 0.0,
+          "lower": -0.017723693242411683,
+          "upper": 0.017723693242411683,
+          "n": 384
+        }
+      }
+    }
+  },
+  "matched_query_hashes": 4608,
+  "both_registered_correct": {
+    "rgb": {
+      "B1": 416,
+      "B2": 220
+    },
+    "jpeg": {
+      "B1": 339,
+      "B2": 451
+    },
+    "crop": {
+      "B1": 1,
+      "B2": 0
+    }
+  },
+  "chunks": {
+    "00000.json": "8739c0dd2770fd23dd1241ac0a31f74261af840da552bab3481d9b6e2f90107c",
+    "00001.json": "1bb65a6784a2ff7ff31b0fe6f00821cd55ab719ad9a637b894dffed4221b0305",
+    "00002.json": "7c60accb826bab0c99492e77304ea17caff34be536c359d415eaa0f6e589257f",
+    "00003.json": "885a2fe4f2a28cfd410e5707f6f968cb423c75679dd728d3055ea55b09cb4892",
+    "00004.json": "5c0473d74d549660672bcbc1deda4da200ece69bd4e64d458fa91bcf09364054",
+    "00005.json": "cc3b69a75bc025d20415cbcba70d1d1538cad6d0f653c575cdcac606b444e529",
+    "00006.json": "567645410f926530713d63855fbce49976133440228d29dfc880be9e9a634179",
+    "00007.json": "535f027765bf44ebe2eb8bfa27e9f6fd2e438ddfd9e5a37e2a51cb096384908d",
+    "00008.json": "e61f7bd9a66f8d833f476cf20821baf307820558d5c249834d63a9714d8f6ca9",
+    "00009.json": "36f10ad1f1d89c0eb137726f4fed2927c98305e73bc2a6805b6bbae7d6ee6390",
+    "00010.json": "b307a9d677c8590029a63d4e9d1af3e3e7244dd064bac8bc20febb45023dfdc3",
+    "00011.json": "9123d41d915bcf2b1bc85a820f228e5f11904232b424d7ca2195c9a6738155d6",
+    "00012.json": "af79d2b8bda2148863ae736bbab9a3d363a9c9805e21446cb9169097e7950ad7",
+    "00013.json": "30cde1c414d59b403b25db4fd0c1a38e3d4db4a1d245f92a3109bbf2c56e8602",
+    "00014.json": "8310df1e603699e370f3489b2940679a71595ad272db286c0657301ec33ad3d2",
+    "00015.json": "a0db3cb6c3ebfeda8749b2b9490c98fc5912701607c5dd8d628e7f183b19aa54",
+    "00016.json": "eeb5b833f2a1e05bd02ea79d8117305e996f50858dd5dba52681f1746dd5cc15",
+    "00017.json": "a9daded5371f1e424fc8cc872fcc4a95f257b912dee3c6e90009362423553ef8",
+    "00018.json": "29f88c3fa09c796675a28172f8454dcc2bb95c3e4a1f5ab60e5270ffd5f8218a",
+    "00019.json": "da0b2fabb475409bae1e9f00a3af7d4e008bf806206744ec6e937e784b414d59",
+    "00020.json": "a4e52c3bce20367cc4649e2221f07f4e61f7632be0122095f277a73d43534330",
+    "00021.json": "e8a772b02c38a3b37c3f2cf387fc38cc673adbf9d1abc7fc00755d16310ec83f",
+    "00022.json": "217432a8101797ca8d05e0e0f744277abb0e865c9c04014f670e043987455e55",
+    "00023.json": "76216ec366feb7ec8461d9bf6e39c9b75f8e885a251e5c029e7ff5607842ac66"
+  }
+}

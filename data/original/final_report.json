@@ -1,0 +1,1017 @@
+{
+  "scope": "generated_confirmatory",
+  "proposed_combination": [
+    "SSCD-Large",
+    "pixel_mixture_search"
+  ],
+  "k": 5,
+  "thresholds": {
+    "B0": 0.25640422105789185,
+    "B1": 0.007218167185783386,
+    "B2": 0.03751370310783386,
+    "B3": 0.03751370310783386
+  },
+  "sample_plan": {
+    "n_positive": 2775,
+    "n_negative": 971,
+    "hypotheses": {
+      "H1": {
+        "n": 2015,
+        "pilot_discordances": 22,
+        "pilot_n": 48,
+        "planning_discordance": 0.5607207426079469,
+        "power": 0.8003707247901056
+      },
+      "H2": {
+        "n": 160,
+        "pilot_discordances": 0,
+        "pilot_n": 48,
+        "planning_discordance": 0.05,
+        "power": 0.8157757042685099
+      },
+      "H3": {
+        "n": 2775,
+        "pilot_discordances": 33,
+        "pilot_n": 48,
+        "planning_discordance": 0.7760464522424019,
+        "power": 0.8002329694639166
+      }
+    },
+    "minimum_negative_if_zero_errors": 437,
+    "negative_probability_of_certifying": 0.8676202709470385,
+    "negative_planning_rate": 0.002,
+    "negative_alpha_per_method": 0.0125,
+    "practical_difference": 0.05,
+    "n_same": 24,
+    "purpose": "generated_confirmatory",
+    "needed_originals": 7057,
+    "available_originals": 7057
+  },
+  "false_pair_limit": 0.01,
+  "methods": {
+    "B0": {
+      "false_pairs": 41,
+      "negative_count": 971,
+      "negative_by_type": {
+        "single_known": {
+          "n": 248,
+          "false_pairs": 23
+        },
+        "one_known_blend": {
+          "n": 248,
+          "false_pairs": 4
+        },
+        "single_unknown": {
+          "n": 235,
+          "false_pairs": 10
+        },
+        "two_unknown_blend": {
+          "n": 240,
+          "false_pairs": 4
+        }
+      },
+      "false_pair_rate": 0.042224510813594233,
+      "simultaneous_upper": 0.05905422678295339,
+      "risk_supported": false,
+      "primary_both_rate": 0.13801801801801802,
+      "conditions": {
+        "positive_10_same_prompt": {
+          "n": 1381,
+          "correct_pair": 75,
+          "wrong_pair": 5,
+          "deferred": 1301,
+          "weak_id_recovered": 75,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_25_same_prompt": {
+          "n": 1381,
+          "correct_pair": 415,
+          "wrong_pair": 1,
+          "deferred": 965,
+          "weak_id_recovered": 415,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_50_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1294,
+          "wrong_pair": 0,
+          "deferred": 87,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_75_same_prompt": {
+          "n": 1381,
+          "correct_pair": 638,
+          "wrong_pair": 56,
+          "deferred": 687,
+          "weak_id_recovered": 638,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_90_same_prompt": {
+          "n": 1381,
+          "correct_pair": 311,
+          "wrong_pair": 112,
+          "deferred": 958,
+          "weak_id_recovered": 311,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_10_different_prompt": {
+          "n": 1394,
+          "correct_pair": 110,
+          "wrong_pair": 2,
+          "deferred": 1282,
+          "weak_id_recovered": 110,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_25_different_prompt": {
+          "n": 1394,
+          "correct_pair": 410,
+          "wrong_pair": 2,
+          "deferred": 982,
+          "weak_id_recovered": 411,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_50_different_prompt": {
+          "n": 1394,
+          "correct_pair": 899,
+          "wrong_pair": 23,
+          "deferred": 472,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_75_different_prompt": {
+          "n": 1394,
+          "correct_pair": 589,
+          "wrong_pair": 88,
+          "deferred": 717,
+          "weak_id_recovered": 589,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_90_different_prompt": {
+          "n": 1394,
+          "correct_pair": 288,
+          "wrong_pair": 118,
+          "deferred": 988,
+          "weak_id_recovered": 288,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_10_different_prompt": {
+          "n": 23,
+          "correct_pair": 7,
+          "wrong_pair": 1,
+          "deferred": 15,
+          "weak_id_recovered": 7,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_25_different_prompt": {
+          "n": 23,
+          "correct_pair": 10,
+          "wrong_pair": 1,
+          "deferred": 12,
+          "weak_id_recovered": 10,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_50_different_prompt": {
+          "n": 23,
+          "correct_pair": 15,
+          "wrong_pair": 0,
+          "deferred": 8,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_75_different_prompt": {
+          "n": 23,
+          "correct_pair": 8,
+          "wrong_pair": 0,
+          "deferred": 15,
+          "weak_id_recovered": 8,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_90_different_prompt": {
+          "n": 23,
+          "correct_pair": 4,
+          "wrong_pair": 1,
+          "deferred": 18,
+          "weak_id_recovered": 4,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_10_same_prompt": {
+          "n": 1,
+          "correct_pair": 0,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 0,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_25_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_50_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_75_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_90_same_prompt": {
+          "n": 1,
+          "correct_pair": 0,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 0,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        }
+      }
+    },
+    "B1": {
+      "false_pairs": 3,
+      "negative_count": 971,
+      "negative_by_type": {
+        "single_known": {
+          "n": 248,
+          "false_pairs": 0
+        },
+        "one_known_blend": {
+          "n": 248,
+          "false_pairs": 3
+        },
+        "single_unknown": {
+          "n": 235,
+          "false_pairs": 0
+        },
+        "two_unknown_blend": {
+          "n": 240,
+          "false_pairs": 0
+        }
+      },
+      "false_pair_rate": 0.003089598352214212,
+      "simultaneous_upper": 0.009995351452671258,
+      "risk_supported": true,
+      "primary_both_rate": 0.5971171171171171,
+      "conditions": {
+        "positive_10_same_prompt": {
+          "n": 1381,
+          "correct_pair": 965,
+          "wrong_pair": 1,
+          "deferred": 415,
+          "weak_id_recovered": 965,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_25_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1312,
+          "wrong_pair": 2,
+          "deferred": 67,
+          "weak_id_recovered": 1312,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_50_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1381,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_75_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1295,
+          "wrong_pair": 0,
+          "deferred": 86,
+          "weak_id_recovered": 1295,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_90_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1024,
+          "wrong_pair": 0,
+          "deferred": 357,
+          "weak_id_recovered": 1024,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_10_different_prompt": {
+          "n": 1394,
+          "correct_pair": 539,
+          "wrong_pair": 4,
+          "deferred": 851,
+          "weak_id_recovered": 539,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_25_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1065,
+          "wrong_pair": 2,
+          "deferred": 327,
+          "weak_id_recovered": 1065,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_50_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1345,
+          "wrong_pair": 1,
+          "deferred": 48,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_75_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1117,
+          "wrong_pair": 1,
+          "deferred": 276,
+          "weak_id_recovered": 1117,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_90_different_prompt": {
+          "n": 1394,
+          "correct_pair": 787,
+          "wrong_pair": 1,
+          "deferred": 606,
+          "weak_id_recovered": 787,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_10_different_prompt": {
+          "n": 23,
+          "correct_pair": 15,
+          "wrong_pair": 0,
+          "deferred": 8,
+          "weak_id_recovered": 15,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_25_different_prompt": {
+          "n": 23,
+          "correct_pair": 20,
+          "wrong_pair": 0,
+          "deferred": 3,
+          "weak_id_recovered": 20,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_50_different_prompt": {
+          "n": 23,
+          "correct_pair": 23,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_75_different_prompt": {
+          "n": 23,
+          "correct_pair": 17,
+          "wrong_pair": 0,
+          "deferred": 6,
+          "weak_id_recovered": 17,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_90_different_prompt": {
+          "n": 23,
+          "correct_pair": 14,
+          "wrong_pair": 0,
+          "deferred": 9,
+          "weak_id_recovered": 14,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_10_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_25_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_50_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_75_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_90_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        }
+      }
+    },
+    "B2": {
+      "false_pairs": 2,
+      "negative_count": 971,
+      "negative_by_type": {
+        "single_known": {
+          "n": 248,
+          "false_pairs": 0
+        },
+        "one_known_blend": {
+          "n": 248,
+          "false_pairs": 2
+        },
+        "single_unknown": {
+          "n": 235,
+          "false_pairs": 0
+        },
+        "two_unknown_blend": {
+          "n": 240,
+          "false_pairs": 0
+        }
+      },
+      "false_pair_rate": 0.0020597322348094747,
+      "simultaneous_upper": 0.008338512975118888,
+      "risk_supported": true,
+      "primary_both_rate": 0.31351351351351353,
+      "conditions": {
+        "positive_10_same_prompt": {
+          "n": 1381,
+          "correct_pair": 372,
+          "wrong_pair": 0,
+          "deferred": 1009,
+          "weak_id_recovered": 372,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 140
+        },
+        "positive_25_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1380,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 1380,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 69
+        },
+        "positive_50_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1381,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "positive_75_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1380,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 1380,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 86
+        },
+        "positive_90_same_prompt": {
+          "n": 1381,
+          "correct_pair": 371,
+          "wrong_pair": 0,
+          "deferred": 1010,
+          "weak_id_recovered": 371,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 26
+        },
+        "positive_10_different_prompt": {
+          "n": 1394,
+          "correct_pair": 497,
+          "wrong_pair": 0,
+          "deferred": 897,
+          "weak_id_recovered": 497,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 322
+        },
+        "positive_25_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1394,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1394,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 329
+        },
+        "positive_50_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1394,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 49
+        },
+        "positive_75_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1394,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1394,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 277
+        },
+        "positive_90_different_prompt": {
+          "n": 1394,
+          "correct_pair": 498,
+          "wrong_pair": 0,
+          "deferred": 896,
+          "weak_id_recovered": 498,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 124
+        },
+        "same_10_different_prompt": {
+          "n": 23,
+          "correct_pair": 8,
+          "wrong_pair": 0,
+          "deferred": 15,
+          "weak_id_recovered": 8,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 2
+        },
+        "same_25_different_prompt": {
+          "n": 23,
+          "correct_pair": 22,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 22,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 3
+        },
+        "same_50_different_prompt": {
+          "n": 23,
+          "correct_pair": 23,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_75_different_prompt": {
+          "n": 23,
+          "correct_pair": 22,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 22,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 6
+        },
+        "same_90_different_prompt": {
+          "n": 23,
+          "correct_pair": 8,
+          "wrong_pair": 0,
+          "deferred": 15,
+          "weak_id_recovered": 8,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 4
+        },
+        "same_10_same_prompt": {
+          "n": 1,
+          "correct_pair": 0,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 0,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_25_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_50_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_75_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_90_same_prompt": {
+          "n": 1,
+          "correct_pair": 0,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 0,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        }
+      }
+    },
+    "B3": {
+      "false_pairs": 2,
+      "negative_count": 971,
+      "negative_by_type": {
+        "single_known": {
+          "n": 248,
+          "false_pairs": 0
+        },
+        "one_known_blend": {
+          "n": 248,
+          "false_pairs": 2
+        },
+        "single_unknown": {
+          "n": 235,
+          "false_pairs": 0
+        },
+        "two_unknown_blend": {
+          "n": 240,
+          "false_pairs": 0
+        }
+      },
+      "false_pair_rate": 0.0020597322348094747,
+      "simultaneous_upper": 0.008338512975118888,
+      "risk_supported": true,
+      "primary_both_rate": 0.31351351351351353,
+      "conditions": {
+        "positive_10_same_prompt": {
+          "n": 1381,
+          "correct_pair": 372,
+          "wrong_pair": 0,
+          "deferred": 1009,
+          "weak_id_recovered": 372,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 372
+        },
+        "positive_25_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1380,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 1380,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 1025
+        },
+        "positive_50_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1291,
+          "wrong_pair": 1,
+          "deferred": 89,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1291,
+          "correct_pair_with_source_outside_shortlist": 19
+        },
+        "positive_75_same_prompt": {
+          "n": 1381,
+          "correct_pair": 1380,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 1380,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 791
+        },
+        "positive_90_same_prompt": {
+          "n": 1381,
+          "correct_pair": 371,
+          "wrong_pair": 0,
+          "deferred": 1010,
+          "weak_id_recovered": 371,
+          "weak_id_n": 1381,
+          "truth_in_first_candidates": 1381,
+          "correct_pair_with_source_outside_shortlist": 371
+        },
+        "positive_10_different_prompt": {
+          "n": 1394,
+          "correct_pair": 497,
+          "wrong_pair": 0,
+          "deferred": 897,
+          "weak_id_recovered": 497,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 497
+        },
+        "positive_25_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1394,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1394,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 1197
+        },
+        "positive_50_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1222,
+          "wrong_pair": 0,
+          "deferred": 172,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1222,
+          "correct_pair_with_source_outside_shortlist": 39
+        },
+        "positive_75_different_prompt": {
+          "n": 1394,
+          "correct_pair": 1394,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1394,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 1025
+        },
+        "positive_90_different_prompt": {
+          "n": 1394,
+          "correct_pair": 498,
+          "wrong_pair": 0,
+          "deferred": 896,
+          "weak_id_recovered": 498,
+          "weak_id_n": 1394,
+          "truth_in_first_candidates": 1394,
+          "correct_pair_with_source_outside_shortlist": 497
+        },
+        "same_10_different_prompt": {
+          "n": 23,
+          "correct_pair": 8,
+          "wrong_pair": 0,
+          "deferred": 15,
+          "weak_id_recovered": 8,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 8
+        },
+        "same_25_different_prompt": {
+          "n": 23,
+          "correct_pair": 22,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 22,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 11
+        },
+        "same_50_different_prompt": {
+          "n": 23,
+          "correct_pair": 18,
+          "wrong_pair": 0,
+          "deferred": 5,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 18,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_75_different_prompt": {
+          "n": 23,
+          "correct_pair": 22,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 22,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 11
+        },
+        "same_90_different_prompt": {
+          "n": 23,
+          "correct_pair": 8,
+          "wrong_pair": 0,
+          "deferred": 15,
+          "weak_id_recovered": 8,
+          "weak_id_n": 23,
+          "truth_in_first_candidates": 23,
+          "correct_pair_with_source_outside_shortlist": 8
+        },
+        "same_10_same_prompt": {
+          "n": 1,
+          "correct_pair": 0,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 0,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_25_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 1
+        },
+        "same_50_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 0,
+          "weak_id_n": 0,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        },
+        "same_75_same_prompt": {
+          "n": 1,
+          "correct_pair": 1,
+          "wrong_pair": 0,
+          "deferred": 0,
+          "weak_id_recovered": 1,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 1
+        },
+        "same_90_same_prompt": {
+          "n": 1,
+          "correct_pair": 0,
+          "wrong_pair": 0,
+          "deferred": 1,
+          "weak_id_recovered": 0,
+          "weak_id_n": 1,
+          "truth_in_first_candidates": 1,
+          "correct_pair_with_source_outside_shortlist": 0
+        }
+      }
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "n": 2775,
+      "wins": 313,
+      "losses": 1100,
+      "difference": -0.2836036036036036,
+      "ci95_conservative": [
+        -0.317839683221023,
+        -0.24859999007461456
+      ],
+      "p_one_sided": 1.0,
+      "p_holm": 1.0,
+      "diagnostic_only": false,
+      "risk_supported": true,
+      "direction_supported": false,
+      "practical_effect_excluded": true
+    },
+    "H2": {
+      "n": 2775,
+      "wins": 0,
+      "losses": 0,
+      "difference": 0.0,
+      "ci95_conservative": [
+        -0.0015778625610554605,
+        0.0015778625610554605
+      ],
+      "p_one_sided": 1.0,
+      "p_holm": 1.0,
+      "diagnostic_only": false,
+      "risk_supported": true,
+      "direction_supported": false,
+      "practical_effect_excluded": true
+    },
+    "H3": {
+      "n": 2775,
+      "wins": 1905,
+      "losses": 0,
+      "difference": 0.6864864864864865,
+      "ci95_conservative": [
+        0.6647487829723009,
+        0.7061455755738706
+      ],
+      "p_one_sided": 0.0,
+      "p_holm": 0.0,
+      "diagnostic_only": false,
+      "risk_supported": true,
+      "direction_supported": true,
+      "practical_effect_excluded": false
+    }
+  },
+  "independent_scores_sha256": "cac858d35b6a5fd16dc0f621e9853106fd517c0672c8cf85bea833f6b40b5a07",
+  "locked_protocol_sha256": "72dbfc91f9d0b4463ff52ac39c8641abc3c70c1a77d33239abefa45ed3aa665f"
+}

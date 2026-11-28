@@ -1,0 +1,34 @@
+{
+  "config_sha256": "46d48a2f88bf06e435397f7f202096463a52645bee523717bac2a2f203716303",
+  "search_ceiling": 8000,
+  "same_half_width": 0.1,
+  "same_tail": 0.00625,
+  "same_endpoint": "clean RGB, B2, one preassigned 90:10 direction per pair; four model/prompt strata",
+  "one_known_half_width": 0.01,
+  "one_known_risk_tail": 0.008333333333333333,
+  "one_known_precision_definition": "P(both RGB upper limits <= their assumed historical rates + margin)",
+  "one_known_historical": {
+    "B1": {
+      "n": 248,
+      "false_pairs": 3
+    },
+    "B2": {
+      "n": 248,
+      "false_pairs": 2
+    }
+  },
+  "original_scores_sha256": "cac858d35b6a5fd16dc0f621e9853106fd517c0672c8cf85bea833f6b40b5a07",
+  "favorable_rates": [
+    0.002,
+    0.002
+  ],
+  "joint_assurance_min": 0.9,
+  "supplement_sources": {
+    "supplement_plan.py": "b0227fa8e9e85162360e020f46512e05d5b67a61f737c633934046a8864dc329",
+    "supplement_collect.py": "bfd31ce2668be97000705f0ffcd67e2a1928c9c19f1a1a978574c3c56aeb2120",
+    "supplement_report.py": "be40163411b521d1d241c62af0c462142c7384110cd4fb85fa5f3f89a40a64d1",
+    "supplement_same_generator.py": "835a76d7b12b9fc6aba451be603ffa39ac26d93572602705dc888a1bc5a03ba6",
+    "supplement_flow.py": "8d28551f5e53deedcc0b18b369de1fc3f8bc8b1ff10f0778cfdb00ee776142cb",
+    "Invoke-H1Revision.ps1": "4da9a611fc1683cefacf0ee21bcaf54ec491438293f7f01a1c8b84159381e57e"
+  }
+}

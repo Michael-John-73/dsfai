@@ -1,0 +1,50 @@
+{
+  "seed": 20261122,
+  "resolution": 512,
+  "dataset": {
+    "kind": "generated_confirmatory",
+    "root": "data",
+    "manifest": "generated/manifest.json",
+    "generators": [
+      "PixArt-alpha/PixArt-Sigma-XL-2-512-MS",
+      "stabilityai/stable-diffusion-2-1-base"
+    ]
+  },
+  "sscd_path": "models/sscd_disc_large.torchscript.pt",
+  "gpu_memory_fraction": 0.92,
+  "fingerprint_batch": 12,
+  "fingerprint_batch_candidates": [
+    6,
+    24,
+    48,
+    96,
+    128
+  ],
+  "gallery_size": 64,
+  "decoy_count": 128,
+  "topic_decoys": 8,
+  "top_k_values": [
+    5,
+    10,
+    20,
+    50
+  ],
+  "alpha": 0.05,
+  "false_pair_limit": 0.01,
+  "calibration_risk_fraction": 0.25,
+  "negative_planning_rate": 0.002,
+  "power": 0.8,
+  "practical_difference": 0.05,
+  "sample_search_ceiling": 6000,
+  "develop": {
+    "positive": 24,
+    "negative": 48,
+    "same_model": 0
+  },
+  "calibration": {
+    "positive": 48,
+    "negative": 160,
+    "same_model": 0
+  },
+  "final_same_model": 24
+}

@@ -1,0 +1,36 @@
+{
+  "n_positive": 2775,
+  "n_negative": 971,
+  "hypotheses": {
+    "H1": {
+      "n": 2015,
+      "pilot_discordances": 22,
+      "pilot_n": 48,
+      "planning_discordance": 0.5607207426079469,
+      "power": 0.8003707247901056
+    },
+    "H2": {
+      "n": 160,
+      "pilot_discordances": 0,
+      "pilot_n": 48,
+      "planning_discordance": 0.05,
+      "power": 0.8157757042685099
+    },
+    "H3": {
+      "n": 2775,
+      "pilot_discordances": 33,
+      "pilot_n": 48,
+      "planning_discordance": 0.7760464522424019,
+      "power": 0.8002329694639166
+    }
+  },
+  "minimum_negative_if_zero_errors": 437,
+  "negative_probability_of_certifying": 0.8676202709470385,
+  "negative_planning_rate": 0.002,
+  "negative_alpha_per_method": 0.0125,
+  "practical_difference": 0.05,
+  "n_same": 24,
+  "purpose": "generated_confirmatory",
+  "needed_originals": 7057,
+  "available_originals": 7057
+}

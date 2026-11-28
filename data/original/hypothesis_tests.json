@@ -1,0 +1,54 @@
+{
+  "scope": "generated_confirmatory",
+  "scores_sha256": "cac858d35b6a5fd16dc0f621e9853106fd517c0672c8cf85bea833f6b40b5a07",
+  "hypotheses": {
+    "H1": {
+      "n": 2775,
+      "wins": 313,
+      "losses": 1100,
+      "difference": -0.2836036036036036,
+      "ci95_conservative": [
+        -0.317839683221023,
+        -0.24859999007461456
+      ],
+      "p_one_sided": 1.0,
+      "p_holm": 1.0,
+      "diagnostic_only": false,
+      "risk_supported": true,
+      "direction_supported": false,
+      "practical_effect_excluded": true
+    },
+    "H2": {
+      "n": 2775,
+      "wins": 0,
+      "losses": 0,
+      "difference": 0.0,
+      "ci95_conservative": [
+        -0.0015778625610554605,
+        0.0015778625610554605
+      ],
+      "p_one_sided": 1.0,
+      "p_holm": 1.0,
+      "diagnostic_only": false,
+      "risk_supported": true,
+      "direction_supported": false,
+      "practical_effect_excluded": true
+    },
+    "H3": {
+      "n": 2775,
+      "wins": 1905,
+      "losses": 0,
+      "difference": 0.6864864864864865,
+      "ci95_conservative": [
+        0.6647487829723009,
+        0.7061455755738706
+      ],
+      "p_one_sided": 0.0,
+      "p_holm": 0.0,
+      "diagnostic_only": false,
+      "risk_supported": true,
+      "direction_supported": true,
+      "practical_effect_excluded": false
+    }
+  }
+}

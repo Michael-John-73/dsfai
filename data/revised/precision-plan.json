@@ -1,0 +1,18 @@
+{
+  "same_per_stratum": 163,
+  "same_half_width": 0.1,
+  "same_total": 652,
+  "one_known_n": 2504,
+  "one_known_half_width": 0.01,
+  "one_known_joint_assurance_at_low_rates": 0.9986040385707559,
+  "one_known_joint_assurance_at_historical_rates_plus_margin": 0.9052203246224796,
+  "one_known_fixed_count_min_n": {
+    "0": 477,
+    "1": 682,
+    "2": 861,
+    "3": 1026
+  },
+  "protocol_sha256": "4a9a5ae7d09b4dfab27af2fb429e62349f6123fc8e9c8d79e9566e3c52ed60db",
+  "main_plan_sha256": "18378f6cc2dcb5387c6c97c686dff3dcdc49fedb078d3cb9732d049141dbed2f",
+  "additional_originals": 6312
+}

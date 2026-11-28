@@ -1,0 +1,123 @@
+{
+  "legacy_report_sha256": "b2aa069f683b85137765244fc291fcca4b7e3cf10cc2cf163360239e0b5f4eb7",
+  "legacy_hypotheses_sha256": "f9307b2a044340f62f73c2cc44549632b59a73bfd4a8ff2b0cc811b243652533",
+  "legacy_lock_sha256": "72dbfc91f9d0b4463ff52ac39c8641abc3c70c1a77d33239abefa45ed3aa665f",
+  "parts_sha256": "76774c2dfa066826d38815ba22274fb9d926aa0f98e4c2aa6a6f742702cc0630",
+  "rgb_thresholds": {
+    "B1": 0.007218167185783386,
+    "B2": 0.03751370310783386
+  },
+  "rgb_sscd_cutoff": 0.25640422105789185,
+  "sscd": {
+    "sha256": "16a196359f91e5fc4e774d5679244c8a661c182309ad4ede0c7e83f6a9861fa0"
+  },
+  "rgb_checkpoint_evidence": {
+    "legacy_audit_sha256": "23cef630ad25758a6b1dd6cec44068f1ff3e50fe447b95a2954f43b45260beda",
+    "legacy_sscd_sha256": "16a196359f91e5fc4e774d5679244c8a661c182309ad4ede0c7e83f6a9861fa0",
+    "current_sscd_sha256": "16a196359f91e5fc4e774d5679244c8a661c182309ad4ede0c7e83f6a9861fa0"
+  },
+  "protocol": {
+    "k": 5,
+    "gallery_size": 64,
+    "ratios": [
+      10,
+      25,
+      75,
+      90
+    ],
+    "negative_ratios": [
+      10,
+      25,
+      50,
+      75,
+      90
+    ],
+    "negative_types": [
+      "single_known",
+      "one_known_blend",
+      "single_unknown",
+      "two_unknown_blend"
+    ],
+    "risk_limit": 0.01,
+    "risk_tail": 0.008333333333333333,
+    "practical_effect": 0.05,
+    "target_power": 0.9,
+    "seed": 2026112701,
+    "alpha": 0.05,
+    "calibration_fraction": 0.25,
+    "planning_floor": 0.002,
+    "reconstruction_penalty": 2,
+    "acceptance": "score > threshold",
+    "generation": {
+      "PixArt-alpha/PixArt-Sigma-XL-2-512-MS": {
+        "steps": 20,
+        "guidance_scale": 4.5,
+        "width": 512,
+        "height": 512,
+        "negative_prompt": ""
+      },
+      "stabilityai/stable-diffusion-2-1-base": {
+        "steps": 30,
+        "guidance_scale": 7.5,
+        "width": 512,
+        "height": 512,
+        "negative_prompt": ""
+      }
+    },
+    "pilot_counts": {
+      "develop": {
+        "positive": 128,
+        "negative": 400
+      },
+      "calibration": {
+        "positive": 0,
+        "negative": 400
+      }
+    },
+    "inference_batch": 288,
+    "case_group": 96,
+    "saved_cases_per_chunk": 16,
+    "supplementary": {
+      "B0": "SSCD cosine top two; original RGB cutoff; JPEG and crop calibrated separately",
+      "removal": "weak missing minus strong missing, two-direction average within pair",
+      "crop_alignment": "fixed crop anchors; same crop on references; calibration negatives only; all final negatives and locked diagnostic positive IDs"
+    },
+    "inputs": {
+      "rgb": {
+        "resolution": 512
+      },
+      "jpeg": {
+        "quality": 85,
+        "subsampling": "4:2:0",
+        "optimize": false,
+        "progressive": false,
+        "libjpeg": "8.0",
+        "pillow": "13.0.0"
+      },
+      "crop": {
+        "center_width": 384,
+        "origin": [
+          64,
+          64
+        ],
+        "size": [
+          512,
+          512
+        ],
+        "interpolation": "CUDA bilinear, align_corners=False, antialias=True"
+      }
+    }
+  },
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "vram_gib": 15.92,
+    "cuda": "13.2",
+    "torch": "2.14.1+cu132",
+    "sscd_precision": "FP32 (TF32 disabled)",
+    "bf16": true,
+    "compute_capability": [
+      12,
+      0
+    ]
+  }
+}
