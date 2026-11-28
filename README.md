@@ -33,7 +33,7 @@ We evaluated 2,775 positive pairs and 971 negative cases. We used one assigned 9
 | H2 | B2 minus B3 at 90:10 | 0.00 | [−0.16, 0.16] | Identical decisions in this comparison |
 | H3 | B2 at 50:50 minus B2 at 90:10 | +68.65 | [66.47, 70.61] | Supported |
 
-![Original recovery by blend proportion](figures/figure_02_recovery_by_mix.png)
+<img src="figures/figure_02_recovery_by_mix.png" alt="Original recovery by blend proportion" width="60%">
 
 *Figure 2. We report recovery by method and ratio and split the B2 results by prompt match. The curves include both blend orientations. We use one preassigned orientation for the original 90:10 tests.*
 
