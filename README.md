@@ -83,6 +83,21 @@ We use Python with NumPy, SciPy and Pillow for the statistical replay. The saved
 ```bash
 python -m pip install -r requirements.txt
 python replay_results.py
+python replay_rgb_calibration.py --check
 ```
 
 We recompute and check the original H1–H3 results, the revised RGB, JPEG and crop summaries and the known-crop control against the archived outputs. We report our results for the specified generator checkpoints, gallery, distractor pool, blend family and transformation settings.
+
+We also check [RGB calibration sensitivity](data/revised/rgb-calibration-sensitivity.json) on the same test cases. With the locked thresholds the B2−B1 interaction was +40.62 percentage points. Using the stored RGB scores from a separate set of 400 calibration negatives reduced it to +1.64 points (95% interval [−0.81, 4.08]). We give separate false-attribution bounds for the four-type negative mixture and for blends with exactly one registered source.
+
+## 6. Reproduce the calibration, gallery-order, and CUDA checks
+
+We provide the [reproducibility archive](reproducibility/verification-replay.zip) with the ranked RGB thresholds, all 160 single-case omissions, paired gallery-order decisions, and the records and totals from the seven CUDA replay stages. For the illustrated street-sweeper and glacier case, we include both original PNGs, the fixed distractor features, and the pixel-scoring commands. We document the generation recipes and checkpoint identifiers for rebuilding the remaining inputs.
+
+We verify the archive after extracting it. Run the following command from the extracted directory. The included README gives the CPU and CUDA commands for the illustrated case and specifies the frozen checkout used for the archived scores.
+
+```bash
+python verify_support.py
+```
+
+We observed zero decision mismatches in 314,152 locked-threshold comparisons and 79,412 alternative RGB comparisons. These counts include repeated evaluations of the same source cases.

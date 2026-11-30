@@ -1,0 +1,185 @@
+{
+  "units": "Rates, paired differences and interval endpoints are fractions.",
+  "inference": {
+    "interaction": "Two-sided 95% empirical Bernstein interval on one observation per source pair.",
+    "moderate_severe": "Two separately estimated contrasts with simultaneous 95% coverage within a calibration.",
+    "risk_upper": "One-sided Clopper-Pearson, per-endpoint alpha 0.008333333333 (0.05/6).",
+    "coverage": "Intervals condition on fixed thresholds. The two calibration analyses reuse test cases. Risk bounds for mixed negatives and the separate one-source cohort apply to separate families. No simultaneous coverage claim spans the two calibrations or the two cohorts."
+  },
+  "original_assigned_90_10_H1": {
+    "n": 2775,
+    "wins": 313,
+    "losses": 1100,
+    "difference": -0.2836036036036036,
+    "ci95_conservative": [
+      -0.317839683221023,
+      -0.24859999007461456
+    ],
+    "p_one_sided": 1.0,
+    "p_holm": 1.0,
+    "diagnostic_only": false,
+    "risk_supported": true,
+    "direction_supported": false,
+    "practical_effect_excluded": true
+  },
+  "primary_160": {
+    "thresholds": {
+      "B1": 0.007218167185783386,
+      "B2": 0.03751370310783386
+    },
+    "moderate": {
+      "estimate": 0.1439622641509434,
+      "lower": 0.1325142969050489,
+      "upper": 0.1554102313968379,
+      "n": 7950
+    },
+    "severe": {
+      "estimate": -0.26220125786163523,
+      "lower": -0.285724903957948,
+      "upper": -0.2386776117653225,
+      "n": 7950
+    },
+    "interaction": {
+      "estimate": 0.4061635220125786,
+      "lower": 0.3825534291165646,
+      "upper": 0.4297736149085926,
+      "n": 7950
+    },
+    "mixed_negatives": {
+      "B1": {
+        "n": 1482,
+        "false_pairs": 1,
+        "rate": 0.0006747638326585695,
+        "upper": 0.004611484357818535,
+        "certified": true
+      },
+      "B2": {
+        "n": 1482,
+        "false_pairs": 0,
+        "rate": 0.0,
+        "upper": 0.0032252140642818105,
+        "certified": true
+      }
+    },
+    "one_registered_source": {
+      "B1": {
+        "n": 2504,
+        "false_pairs": 18,
+        "rate": 0.00718849840255591,
+        "upper": 0.012342396886022788,
+        "certified": false
+      },
+      "B2": {
+        "n": 2504,
+        "false_pairs": 5,
+        "rate": 0.001996805111821086,
+        "upper": 0.005336850279241175,
+        "certified": true
+      }
+    }
+  },
+  "post_hoc_400": {
+    "thresholds": {
+      "B1": 0.005007103085517883,
+      "B2": 0.030062206089496613
+    },
+    "moderate": {
+      "estimate": 0.1439622641509434,
+      "lower": 0.1325142969050489,
+      "upper": 0.1554102313968379,
+      "n": 7950
+    },
+    "severe": {
+      "estimate": 0.12761006289308177,
+      "lower": 0.10269826937544854,
+      "upper": 0.152521856410715,
+      "n": 7950
+    },
+    "interaction": {
+      "estimate": 0.016352201257861635,
+      "lower": -0.008078507573477691,
+      "upper": 0.04078291008920096,
+      "n": 7950
+    },
+    "mixed_negatives": {
+      "B1": {
+        "n": 1482,
+        "false_pairs": 1,
+        "rate": 0.0006747638326585695,
+        "upper": 0.004611484357818535,
+        "certified": true
+      },
+      "B2": {
+        "n": 1482,
+        "false_pairs": 0,
+        "rate": 0.0,
+        "upper": 0.0032252140642818105,
+        "certified": true
+      }
+    },
+    "one_registered_source": {
+      "B1": {
+        "n": 2504,
+        "false_pairs": 24,
+        "rate": 0.009584664536741214,
+        "upper": 0.015340585757406761,
+        "certified": false
+      },
+      "B2": {
+        "n": 2504,
+        "false_pairs": 13,
+        "rate": 0.005191693290734824,
+        "upper": 0.00976286768664114,
+        "certified": true
+      }
+    }
+  },
+  "leave_one_out_original_160": [
+    {
+      "omissions": 159,
+      "thresholds": {
+        "B1": 0.007218167185783386,
+        "B2": 0.03751370310783386
+      },
+      "mixed_negatives": {
+        "B1": {
+          "n": 1482,
+          "false_pairs": 1,
+          "rate": 0.0006747638326585695,
+          "upper": 0.004611484357818535,
+          "certified": true
+        },
+        "B2": {
+          "n": 1482,
+          "false_pairs": 0,
+          "rate": 0.0,
+          "upper": 0.0032252140642818105,
+          "certified": true
+        }
+      }
+    },
+    {
+      "omissions": 1,
+      "thresholds": {
+        "B1": -0.01832977682352066,
+        "B2": -0.005172222852706909
+      },
+      "mixed_negatives": {
+        "B1": {
+          "n": 1482,
+          "false_pairs": 47,
+          "rate": 0.03171390013495277,
+          "upper": 0.04434489318584337,
+          "certified": false
+        },
+        "B2": {
+          "n": 1482,
+          "false_pairs": 39,
+          "rate": 0.02631578947368421,
+          "upper": 0.038030797416308014,
+          "certified": false
+        }
+      }
+    }
+  ]
+}
