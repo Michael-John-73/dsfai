@@ -47,6 +47,10 @@ We tested revised H1 on 7,950 new positive pairs and 1,482 negative cases. We pa
 | JPEG | +19.86 | +12.09 | +7.77 [5.21, 10.32] | 1 / 0.461% | 0 / 0.323% |
 | Crop | −4.35 | −0.45 | −3.90 [−4.92, −2.88] | 14 / 1.735% | 5 / 0.901% |
 
+![Street-sweeper and glacier blends with RGB calibration contrasts](figures/figure_03_calibration.png)
+
+*Figure 3. We trace the same street-sweeper and glacier pair through both calibrations. At 10% sweeper contribution, B2 abstained under the primary calibration and returned the correct pair under the alternative calibration. We show the paired recovery contrasts and confidence intervals across all 7,950 test pairs. [Figure PDF](figures/figure_03_calibration.pdf).*
+
 We found support for revised H1 in RGB under the predefined four-type mixture of negatives. We separately evaluated 2,504 blends with exactly one source registered.
 
 | Input | B1 false attributions / upper bound | B2 false attributions / upper bound |
@@ -55,7 +59,15 @@ We found support for revised H1 in RGB under the predefined four-type mixture of
 | JPEG | 11 / 0.870% | 13 / 0.976% |
 | Crop | 26 / 1.632% | 8 / 0.706% |
 
+![A camera and woodpecker blend alongside false-attribution rates and risk bounds](figures/figure_04_partial_registration.png)
+
+*Figure 4. We illustrate an RGB query with only the camera registered. B1 returned the camera and an unrelated owl, while B2 abstained. We compare observed false-attribution rates and simultaneous one-sided 95% upper bounds for the mixed negatives and the one-registered-source blends. [Figure PDF](figures/figure_04_partial_registration.pdf).*
+
 In the known central-crop control, we held the query and shortlist fixed and aligned gallery pixels before pair scoring. B2 recovered 384 of 384 pairs at each tested proportion in that subset.
+
+![The central crop and its matched gallery coordinates with correct-pair selection counts](figures/figure_05_crop_alignment.png)
+
+*Figure 5. We apply the query's known central crop to the gallery before fitting pairs. We compare the selected partner for the glacier and count correct B2 selections before thresholding for the same 384 pairs at each of four blend proportions. [Figure PDF](figures/figure_05_crop_alignment.pdf).*
 
 | Input | Change in interaction due to input, pp [95% CI] | Change due to recalibration, pp [95% CI] |
 | --- | --- | --- |
