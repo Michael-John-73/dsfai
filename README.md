@@ -51,7 +51,9 @@ We tested revised H1 on 7,950 new positive pairs and 1,482 negative cases. We pa
 
 *Figure 3. We trace the same street-sweeper and glacier pair through both calibrations. At 10% sweeper contribution, B2 abstained under the primary calibration and returned the correct pair under the alternative calibration. We show the paired recovery contrasts and confidence intervals across all 7,950 test pairs. [Figure PDF](figures/figure_03_calibration.pdf).*
 
-We found support for revised H1 in RGB under the predefined four-type mixture of negatives. We separately evaluated 2,504 blends with exactly one source registered.
+We found support for revised H1 at the locked RGB thresholds. At 10% weaker-source contribution, B2 selected 7,168 more true pairs than B1 before thresholding. B2 rejected 11,337 of its correct selections and B1 rejected none, leaving B2 with 4,169 fewer correct returns. In 11,251 of those rejections, the best single-source error was already at or below the B2 threshold. In the remaining 86, the pair residual penalty brought the score below the threshold. On unaligned crops at the same contribution, correct selection before thresholding fell from 3,293 for B1 to 906 for B2.
+
+Both rules met the 1% false-attribution criterion on mixed RGB negatives under both calibrations. We separately evaluated 2,504 blends with exactly one source registered. At the locked RGB thresholds, only B2 met the criterion in that cohort.
 
 | Input | B1 false attributions / upper bound | B2 false attributions / upper bound |
 | --- | --- | --- |
@@ -62,6 +64,8 @@ We found support for revised H1 in RGB under the predefined four-type mixture of
 ![A camera and woodpecker blend alongside false-attribution rates and risk bounds](figures/figure_04_partial_registration.png)
 
 *Figure 4. We illustrate an RGB query with only the camera registered. B1 returned the camera and an unrelated owl, while B2 abstained. We compare observed false-attribution rates and simultaneous one-sided 95% upper bounds for the mixed negatives and the one-registered-source blends. [Figure PDF](figures/figure_04_partial_registration.pdf).*
+
+In the same-generator controls at the assigned 90:10 proportion, B2 recovered 2 to 69 of 163 pairs per stratum. We report these results separately from the main cross-generator comparisons.
 
 In the known central-crop control, we held the query and shortlist fixed and aligned gallery pixels before pair scoring. B2 recovered 384 of 384 pairs at each tested proportion in that subset.
 
