@@ -104,6 +104,8 @@ We also check [RGB calibration sensitivity](data/revised/rgb-calibration-sensiti
 
 ## 6. Reproduce the calibration, gallery-order, and CUDA checks
 
+We preserved the exact repository snapshot cited in the manuscript. [GitHub release `ijmir-875eb9b`](https://github.com/Michael-John-73/dsfai/releases/tag/ijmir-875eb9b) · [Zenodo DOI 10.5281/zenodo.24687819](https://doi.org/10.5281/zenodo.24687819)
+
 We provide the [reproducibility archive](reproducibility/verification-replay.zip) with the ranked RGB thresholds, all 160 single-case omissions, paired gallery-order decisions, and the records and totals from the seven CUDA replay stages. For the illustrated street-sweeper and glacier case, we include both original PNGs, the fixed distractor features, and the pixel-scoring commands. We document the generation recipes and checkpoint identifiers for rebuilding the remaining inputs.
 
 We verify the archive after extracting it. Run the following command from the extracted directory. The included README gives the CPU and CUDA commands for the illustrated case and specifies the frozen checkout used for the archived scores.
